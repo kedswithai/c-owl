@@ -1276,3 +1276,8 @@
 2026-11-30,"AnthropicのIPO目論見書「人類存亡リスク」開示にSEC委員長が「異例だ」——生成AI企業のリスク開示基準が変わるか",https://news.bloombergtax.com/financial-accounting/anthropic-ipo-disclosure-of-existential-ai-risk-sets-standard,AI企業・IPO,Bloomberg Tax
 2026-11-30,"トランプ大統領「スーパーインテリジェンス」大統領令の60日立法提案期限が到来——OSTEPが議会向け定義草案を提出済みか",https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/,AI政策・規制,Whitehouse.gov/Defense One
 2026-11-30,"英議会がOpenAI・Anthropicを召喚——AI安全性巡る公聴会でOpenAIは「安全で手を抜かない」と証言",https://www.yorkshirepost.co.uk/business/we-are-not-racing-to-the-bottom-openai-takes-safety-really-seriously-mps-told-9286137,AI安全性・ガバナンス,Yorkshire Post/City AM
+2026-12-01,"AnthropicがClaude Projectsベータ版をTeam・Enterpriseに提供開始——並列スレッドでマルチタスクを同時処理",https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,AIプロダクト/Anthropic,claude.com
+2026-12-01,"AnthropicがClaude Mythos 5.2をAWS GovCloudで提供開始——公共機関のサイバー防御に特化した初の政府向けMythosアクセス",https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,AIセキュリティ/Anthropic,claude.com
+2026-12-01,"AnthropicがEDK IIファームウェアに18年間潜伏していたCVSS 9.5の脆弱性CVE-2026-97631を発見・公開",https://www.anthropic.com/research/server-firmware-vulnerability,AIセキュリティ/研究,Anthropic Research
+2026-12-01,"Google CloudがAIインフラ11月まとめを発表——TPU 8tx・8i Max新登場、TPU Syncで推論レイテンシを90%超削減",https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month,AIインフラ/Google,Google Cloud Blog
+2026-12-01,"Google CloudがCISO向けSecurity Summit 2026レポートを公開——自律型AIエージェントがサイバー攻撃に実戦投入",https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense,AIセキュリティ/Google,Google Cloud Blog
