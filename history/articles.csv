@@ -1281,3 +1281,8 @@
 2026-12-01,"AnthropicがEDK IIファームウェアに18年間潜伏していたCVSS 9.5の脆弱性CVE-2026-97631を発見・公開",https://www.anthropic.com/research/server-firmware-vulnerability,AIセキュリティ/研究,Anthropic Research
 2026-12-01,"Google CloudがAIインフラ11月まとめを発表——TPU 8tx・8i Max新登場、TPU Syncで推論レイテンシを90%超削減",https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month,AIインフラ/Google,Google Cloud Blog
 2026-12-01,"Google CloudがCISO向けSecurity Summit 2026レポートを公開——自律型AIエージェントがサイバー攻撃に実戦投入",https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense,AIセキュリティ/Google,Google Cloud Blog
+2026-12-02,"AnthropicとOpenAIが「AI開発ペース調整」を共同提唱——Dario Amodeiがフロンティアモデル事前学習を6週間延期",https://www.anthropic.com/news,AIポリシー/安全性,Anthropic
+2026-12-02,"EU AI法、12月2日からAI生成の非同意ヌード・CSAMを全面禁止——違反は最大€3,500万の制裁",https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban,AI規制/EU,EU Parliament
+2026-12-02,"AWS re:Invent 2026開幕——エージェント型コーディング向け「Amazon Ergo」とBedrock新機能を発表",https://aws.amazon.com/blogs/aws/,AIプロダクト/AWS,AWS Blog
+2026-12-02,"英国首相Burnham、AI閣議委員会の設置とフロンティアAIテスト向け5億ポンド追加拠出を発表",https://www.gov.uk/government/news/,AI政策/英国,UK Government
+2026-12-02,"AppleがAP通信・BBC・CNNなど25社以上と契約成立——Siri AIがリアルタイムニュースを回答に活用",https://9to5mac.com/2026/08/12/report-apple-seeks-publisher-deals-to-give-siri-ai-better-access-to-current-events/,AIプロダクト/Apple,9to5Mac
