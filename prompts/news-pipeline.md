@@ -26,7 +26,7 @@
 DATE=$(TZ=Asia/Tokyo date +%Y-%m-%d)
 echo $DATE
 git pull origin main
-tail -100 history/articles.csv
+grep -E 'go\.jp|lg\.jp' history/articles.csv
 tail -200 history/seen.csv 2>/dev/null
 ```
 
