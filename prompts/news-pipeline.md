@@ -17,7 +17,7 @@
   （`cd /repo` のような絶対パス移動は不要です。そのまま作業してください）
 - `git` は認証済みです。`git push origin HEAD:main` がそのまま通ります
 - `git config` の user.name / user.email はワークフロー側で設定済みです。再設定は不要です
-- 外部サイトへの通信は制限されていません。政府サイトへの WebFetch は通ります
+- 一部の政府サイト（moj.go.jp）は自動取得を断ります。`CLAUDE.md` の「読めないサイトの扱い」に従ってください
   （`EGRESS_BLOCKED` が出た場合は環境異常です。`CLAUDE.md` の「WebFetch がブロックされた場合」に従ってください）
 
 ## 最初に必ず実行すること
@@ -27,10 +27,11 @@ DATE=$(TZ=Asia/Tokyo date +%Y-%m-%d)
 echo $DATE
 git pull origin main
 tail -100 history/articles.csv
+tail -200 history/seen.csv 2>/dev/null
 ```
 
 - 以降のファイル名・コミットメッセージはすべてこの `$DATE`（JST）を使用します
-- `history/articles.csv` に記録済みのURL・タイトルと同一または類似する記事は**除外**します
+- `history/articles.csv` と `history/seen.csv` に記録済みのURL・タイトルと同一または類似するものは**除外**します
   （タイトルが異なっても、同じ政策・通知・発表を報じているものは重複とみなします）
 
 ## 成果物
@@ -42,6 +43,7 @@ tail -100 history/articles.csv
 | `drafts/$DATE-advocate.md` | STEP 4 の敵対的レビュー結果 |
 | `news/$DATE.md` | STEP 5 の公開版（**0件の日も必ず作成する**） |
 | `history/articles.csv` | 公開した記事を追記 |
+| `history/seen.csv` | 「Xだけ」「要確認」に載せた情報を追記 |
 
 ## 完了時
 
@@ -50,7 +52,7 @@ tail -100 history/articles.csv
 最後に、次の内訳を出力の冒頭に表示してください。
 
 ```
-収集候補 ◯件 → 48時間以内 ◯件 → 出典URL確認済み ◯件 → ファクトチェック通過 ◯件 → 公開 ◯件
+収集候補 ◯件 → 7日以内 ◯件 → 出典URL確認済み ◯件 → ファクトチェック通過 ◯件 → 記事 ◯件 ／ Xだけ ◯件 ／ 要確認 ◯件
 ```
 
 プッシュに失敗した場合は、生成した記事全文をそのまま出力に表示してください。
