@@ -1363,3 +1363,8 @@
 2026-12-17,"OpenAIがMac向けSkydiveを発表——音声・リアルタイム映像でPCを最大26倍速で操作するAIエージェント",https://openai.com/index/meet-skydive/,AIプロダクト/OpenAI,OpenAI
 2026-12-17,"GoogleがGeminiを常駐型AIエージェントに進化——毎朝スケジュール管理・代理電話を米国など4か国で無料提供開始",https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/,AIプロダクト/Google,Google Blog
 2026-12-17,"技能実習・育成就労の雇用契約書及び雇用条件書、9言語の翻訳版を掲載",https://www.otit.go.jp/news/cat4/edb6401ddb3a58d941998a0f21438084f70a9a98.html,外国人材/技能実習・育成就労,外国人技能実習機構（OTIT）（2026年12月16日）
+2026-12-18,"Anthropicが「Claude Conjectures」公開——Claudeエージェントが発見した生物学的予想270件に最大1億ドルを助成",https://www.anthropic.com/conjectures,AIモデル/科学,Anthropic
+2026-12-18,"MistralがNvidiaと共同でFlash 5・Nanoをオープンウェイト公開——DeepSeek V4.1 Flash相当の性能で中国勢に対抗",https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/,AIモデル/OSS,TechCrunch
+2026-12-18,"米商務長官Lutnick、密輸チップのGPS追跡・無効化を義務付けへ——上院銀行委員会で表明",https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/,AIチップ/規制,TechCrunch
+2026-12-18,"ClaudeがmacOS/Windows/Linuxで音声入力クイック書き起こしを追加——カーソル位置に声で文字入力が可能に",https://claude.com/changelog,AIプロダクト/Anthropic,Anthropic
+2026-12-18,"AnthropicとArmがAIエージェントの機器制御標準Model Hardware Standardを産業ロボット・センサーに拡張",https://www.anthropic.com/news/model-hardware-standard-arm,AIプロダクト/Anthropic,Anthropic
