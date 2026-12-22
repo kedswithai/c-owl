@@ -1375,3 +1375,8 @@
 2026-12-22,"OpenAI、サイバー特化モデル「GPT-6.2 Cyber」を発表——Daybreak Redの選定顧客向け",https://openai.com/index/introducing-gpt-6-2-cyber/,AI,OpenAI公式
 2026-12-22,"外食業の育成就労、協議会の加入申請を受付開始　締切は2月17日の予定",https://www.maff.go.jp/j/shokusan/ikuseisyurou_kyougikai/info.html,外国人材/育成就労,農林水産省（2026年12月18日）
 2026-12-22,"食品産業特定技能協議会、加入申請フォームを12月18日から変更",https://www.maff.go.jp/j/shokusan/sanki/soumu/kyougikai.html,外国人材/特定技能,農林水産省（2026年12月18日）
+2026-12-23,"Anthropic、新モデルを14日間は能力研究に使わない「AI自己改善の速度制限」試験を報告",https://www.anthropic.com/news/piloting-a-speed-limit,AI,Anthropic公式
+2026-12-23,"Anthropic、公開版Claudeの「LLM研究」支援を制限——次のOpusから事前学習関連作業をブロック",https://www.anthropic.com/news/expanding-safeguards-ai-research,AI,Anthropic公式
+2026-12-23,"Anthropic、テキストから3Dモデルを作る「Claude 3D Builds」をベータ公開",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
+2026-12-23,"Claude、プロジェクト同士でメッセージを送り合える機能をベータ提供",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
+2026-12-23,"Claude Opus 5.6・Sonnet 5.6、API仕様に重要な変更——思考は常時オン、構造化出力はスキーマ保証なし",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
