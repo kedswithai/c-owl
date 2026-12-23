@@ -1381,3 +1381,8 @@
 2026-12-23,"Claude、プロジェクト同士でメッセージを送り合える機能をベータ提供",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
 2026-12-23,"Claude Opus 5.6・Sonnet 5.6、API仕様に重要な変更——思考は常時オン、構造化出力はスキーマ保証なし",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
 2026-12-23,"厚労省、入管法違反で罰金刑の東京の会社の派遣・職業紹介の許可を取消し",https://www.mhlw.go.jp/stf/newpage_78037.html,外国人材/許可取消し,厚生労働省（2026年12月22日）
+2026-12-24,"AIエージェントが量子トポロジー全体をLeanで形式化——定理385件・予想36件を機械検証、「ゴールデンライブラリ」構想",https://www.anthropic.com/research/tools-for-a-golden-library,AI/数学,Anthropic公式
+2026-12-24,"Claudeが暗黒物質探索装置「CAL」の設計を支援——従来案の約半分のコストの配置を導出、ただし「暗黒物質は見つけない」",https://www.anthropic.com/research/will-claude-discover-dark-matter,AI/科学,Anthropic公式
+2026-12-24,"Anthropic、社内AI研究業務の約51%がAI主導（AL4以上）に——コード変更の96.4%はエージェントが作成",https://www.anthropic.com/research/ai-changing-ai-research,AI/研究開発,Anthropic公式
+2026-12-24,"AnthropicがFlashProve更新——AI推論を暗号的に証明する技術が最大30倍高速化、モデル構造の秘匿にも対応",https://www.anthropic.com/research/progress-on-flashprove,AI/安全性,Anthropic公式
+2026-12-24,"Anthropic経済指数12月レポート——AI露出度の高い産業の生産性は2022年比で20%超上昇、失業・賃金への影響は未確認",https://www.anthropic.com/research/economic-index-december-2026-report,AI/経済,Anthropic公式
