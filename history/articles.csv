@@ -1401,3 +1401,8 @@
 2026-12-29,"Claudeのブラウザ作業に保存ログインのベータ、PIN・APIキーは安全フォームで入力",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
 2026-12-29,"Claude製品のオートモード、2027年2月16日に変更",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
 2026-12-29,"Messages APIでMCPコネクタ経由の画像をClaudeが認識（ベータ）",https://claude.com/changelog,AI,Claude 変更履歴（Anthropic公式）
+2026-12-31,AnthropicがClaude Desktopの端末チェック機能を無効化——転売業者検出の実験が「スパイウェア」と批判される,https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash,AI,BleepingComputer
+2026-12-31,中国、初の包括的AI法の草案を全人代常務委に提出——81条・6章で分類・段階別のガバナンスを規定,https://www.chinadaily.com.cn/a/202612/28/WS6b31ec00e4b03ebf851a4bc2.html,AI,China Daily
+2026-12-31,Google DeepMind、GeminiのCarbon・Neonに暗号解読の悪用を防ぐ安全策を展開開始,https://testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini,AI,TestingCatalog
+2026-12-31,Z.ai、754BパラメータのGLM-5.4の重みをHugging Faceで公開——Loop Transformer採用、100万トークン文脈,https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer,AI,Pandaily
+2026-12-31,Moonshot AI、初のFlash級モデルKimi K3.2 Flashを発表——100万トークン文脈、ファーウェイ・アリババ製チップにも対応,https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/,AI,TechNode
