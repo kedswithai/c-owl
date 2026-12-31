@@ -1406,3 +1406,8 @@
 2026-12-31,Google DeepMind、GeminiのCarbon・Neonに暗号解読の悪用を防ぐ安全策を展開開始,https://testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini,AI,TestingCatalog
 2026-12-31,Z.ai、754BパラメータのGLM-5.4の重みをHugging Faceで公開——Loop Transformer採用、100万トークン文脈,https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer,AI,Pandaily
 2026-12-31,Moonshot AI、初のFlash級モデルKimi K3.2 Flashを発表——100万トークン文脈、ファーウェイ・アリババ製チップにも対応,https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/,AI,TechNode
+2027-01-01,GoogleがGemini 4の2モデルのコード窃取を8-Kで開示,https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach,AI,BleepingComputer
+2027-01-01,Anthropic、Claude MythosでAMD GPUへの移植を約3日に短縮と説明,https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat,AI,Tom's Hardware
+2027-01-01,下院エネルギー・商業委、AI大手5社CEOを2027年2月9日の公聴会に招致,https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/,AI,Associated Press（Washington Times掲載）
+2027-01-01,Oracle、OpenAI向けミシガン州データセンターで約160億ドルの資金調達,https://thenextweb.com/news/oracle-data-centre-16-billion-financing-stargate,AI,The Next Web
+2027-01-01,Moore Threads、256GPU超ノード「C256」と新GPU「S6000」・10万GPU構想を発表,https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/,AI,TechNode
